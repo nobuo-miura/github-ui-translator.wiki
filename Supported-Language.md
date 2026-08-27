@@ -8,6 +8,6 @@
 | Español (Spanish) | ✅ Supported | `v0.1.7` |
 | Português do Brasil (Brazilian Portuguese) | ✅ Supported | `v0.1.7` |
 | Deutsch (German) | ✅ Supported | `v0.1.7` |
-| Русский (Russian) | Not supported | — |
-| Français (French) | Not supported | — |
-| 한국어 (Korean) | Not supported | — |
+| 한국어 (Korean) | ✅ Supported | `v0.1.8` |
+| Русский (Russian) | Not supported | `v0.1.9` |
+| Français (French) | Not supported | `v0.1.9` |
