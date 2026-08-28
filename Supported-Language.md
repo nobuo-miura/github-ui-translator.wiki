@@ -9,5 +9,5 @@
 | Português do Brasil (Brazilian Portuguese) | ✅ Supported | `v0.1.7` |
 | Deutsch (German) | ✅ Supported | `v0.1.7` |
 | 한국어 (Korean) | ✅ Supported | `v0.1.8` |
-| Русский (Russian) | Not supported | `v0.1.9` |
-| Français (French) | Not supported | `v0.1.9` |
+| Русский (Russian) | ✅ Supported | `v0.1.9` |
+| Français (French) | ✅ Supported | `v0.1.9` |
