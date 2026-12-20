@@ -23,4 +23,4 @@ These languages are not offered by GitHub Docs.
 | Language | Status | Supported since |
 |---|---|---|
 | 繁體中文 (Traditional Chinese) | ✅ Supported | `v0.1.16` |
-| Українська (Ukrainian) | 🚧 Coming soon | `v0.4.1` |
+| Українська (Ukrainian) | ✅ Supported | `v0.4.1` |
